@@ -1,4 +1,4 @@
-# From zero to LoRaWAN gateway in a weekend
+# From zero to LoRaWAN in a weekend
 
 So you want to extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood but missed the kickstarter to buy a gateway?
 

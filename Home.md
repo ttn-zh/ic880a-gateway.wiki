@@ -13,11 +13,11 @@ Here's our shopping list:
 - iC880a concentrator board, EUR 189.- (excl. tax) ([Order here](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html))
 - Pigtail for antenna, EUR 6.5 (excl. tax) ([Order here](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html))
 - Raspberry Pi, EUR 32.- (it should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems) ([Order here](http://de.farnell.com/raspberry-pi/raspberrypi-2-modb-1gb/sbc-raspberry-pi-2-model-b-1gb/dp/2461030))
-- Dual female Jumper Wires
-- SD Card
-- WiFi dongle
-- Power Supply 2A, EUR 7.84 ([Order here](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498))
-- Antenna, EUR 4.68 ([Order here](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899))
+- Dual female Jumper Wires: 2x short ones (10cm) for power/ground; 5x long ones (20cm) for SPI
+- microSD Card (4Gb at least)
+- WiFi dongle (e.g. Edimax EW-7811UN)
+- Power Supply 2A with micro USB, EUR 7.84 ([Order here](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498))
+- Antenna 3dB or better, EUR 4.68 ([Order here](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899))
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
 

@@ -55,7 +55,7 @@ Some things won't be easily accessible once we mount the boards, so better conne
 The stage is set! We can start mounting our gateway:
 
 - Drill the mount holes for both boards on the mounting plate
-- Mount both boards on the mounting plate
+- Mount both boards on the mounting plate (add spacers between board and mounting plate for ventilation)
 - Mount the mounting plate in the enclosure
 - Install the antenna (**WARNING**: never power up without the antenna!)
 - Connect the jumper wires between the two boards using the following table:

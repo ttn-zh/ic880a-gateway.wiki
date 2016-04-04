@@ -128,7 +128,7 @@ And add the following block at the end of the file, replacing SSID and password 
 		    psk="Your_wifi_password"
 		}
  
-- Clone the installer and start the installation
+- Clone [the installer](https://github.com/ttn-zh/ic880a-gateway/tree/spi) and start the installation
 
         $ git clone https://github.com/ttn-zh/ic880a-gateway.git ~/ic880a-gateway
         $ cd ~/ic880a-gateway

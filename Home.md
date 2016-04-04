@@ -122,5 +122,5 @@ And add the following block at the end of the file, replacing SSID and password 
         $ cd ~/ic880a-gateway
         $ sudo ./install.sh spi
 
-- If you want to use the remote configuration option, please make sure you have created a file with your gateway EUI in the [Gateway Remote Config respot](https://github.com/ttn-zh/gateway-remote-config). 
+- If you want to use the remote configuration option, please make sure you have created a JSON file named as your gateway EUI (e.g. `B827EBFFFE7B80CD.json`) in the [Gateway Remote Config repository](https://github.com/ttn-zh/gateway-remote-config). 
 - Unplug the Ethernet cable, close the enclosure and install the gateway in a nice location to give your neighborhood the joy of IoT!

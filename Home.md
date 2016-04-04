@@ -106,7 +106,7 @@ This step is completely optional and remains your decision.
 
         $ sudo userdel -rf pi
 
-- Configure the wifi credentials
+- Configure the wifi credentials (check [here for additional details](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md))
 
         $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
 

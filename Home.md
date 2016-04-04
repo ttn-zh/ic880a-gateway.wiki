@@ -1,0 +1,125 @@
+# From zero to LoRaWAN gateway in a weekend
+
+So you want to extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood but missed the kickstarter to buy a gateway?
+
+*Worry not!* It's really easy to build one yourself that is on par with most other gateways when it comes to specs, but is significantly cheaper.
+
+## Ordering the parts
+
+Our gateway will be based on the IMST iC880a board. This is the most important piece, the rest are components you might even have already lying around.
+
+Here's our shopping list:
+
+- iC880a concentrator board, EUR 189.- (excl. tax) ([Order here](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html))
+- Pigtail for antenna, EUR 6.5 (excl. tax) ([Order here](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html))
+- Raspberry Pi, EUR 32.- (it should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems) ([Order here](http://de.farnell.com/raspberry-pi/raspberrypi-2-modb-1gb/sbc-raspberry-pi-2-model-b-1gb/dp/2461030))
+- Dual female Jumper Wires
+- SD Card
+- WiFi dongle
+- Power Supply 2A, EUR 7.84 ([Order here](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498))
+- Antenna, EUR 4.68 ([Order here](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899))
+
+That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
+
+- IP67 Enclosure
+- Mounting plate, screws and spacers
+
+Now sit and wait for the postman to make you happy.
+
+## Putting it all together
+
+And now comes the fun part!
+
+First, let's prepare the SD card so that we can insert it on the RPi and be ready to boot:
+
+- Download [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/)
+- Follow the [installation instructions](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to create the SD card
+
+Some things won't be easily accessible once we mount the boards, so better connect them before hand:
+
+- Install the SD card in the RPi
+- Connect the WiFi dongle to RPi
+- Connect the pigtail to iC880a
+
+The stage is set! We can start mounting our gateway:
+
+- Drill the mount holes for both boards on the mounting plate
+- Mount both boards on the mounting plate
+- Mount the mounting plate in the enclosure
+- Install the antenna (**WARNING**: never power up without the antenna!)
+- Connect the jumper wires between the two boards using the following table:
+
+iC880a pin      | Description   | RPi physical pin
+----------------|---------------|-----------------
+21              | Supply 5V     | 2
+22              | GND           | 6
+13              | Reset         | 22
+14              | SPI CLK       | 23
+15              | MISO          | 21
+16              | MOSI          | 19
+17              | NSS           | 24
+
+[[https://github.com/ttn-zh/ic880a-gateway/blob/master/pinout.jpg|alt=Pinout]]
+
+We're now ready to power up and start configuring our gateway!
+
+## Setting up the software
+
+- Connect an Ethernet cable to the RPi
+- Plug the power supply of the RPi which will also power the concentrator board
+- From a computer in the same LAN, `ssh` into the RPi using the default hostname:
+
+        local $ ssh pi@raspberrypi.local
+
+- Use `raspi-config` utility to **enable SPI** (`9 Advanced options -> A6 SPI`) and also expand the filesystem (`1 Expand filesystem`):
+
+        $ sudo raspi-config
+
+- Reboot
+- Configure locales and time zone:
+
+        $ sudo dpkg-reconfigure locales
+        $ sudo dpkg-reconfigure tzdata
+
+- Make sure you have an updated installation and install `git`:
+
+        $ sudo apt-get update
+        $ sudo apt-get upgrade
+        $ sudo apt-get install git
+
+- Create new user for TTN and add it to sudoers
+
+        $ sudo adduser ttn
+        $ sudo adduser ttn sudo
+
+- To prevent the system asking root password regularly, add TTN user in sudoers file
+
+        $ sudo visudo
+
+Add the line `ttn ALL=(ALL) NOPASSWD: ALL`
+
+:warning: Beware this allows a connected console with the ttn user to issue any commands on your system, without any password control.
+This step is completely optional and remains your decision.
+
+- Logout and login as `ttn` and remove the default `pi` user
+
+        $ sudo userdel -rf pi
+
+- Configure the wifi credentials
+
+        $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
+
+And add the following block at the end of the file, replacing SSID and password to match your network:
+
+		network={
+		    ssid="The_SSID_of_your_wifi"
+		    psk="Your_wifi_password"
+		}
+ 
+- Clone the installer and start the installation
+
+        $ git clone https://github.com/ttn-zh/ic880a-gateway.git ~/ic880a-gateway
+        $ cd ~/ic880a-gateway
+        $ sudo ./install.sh spi
+
+- Unplug the Ethernet cable, close the enclosure and install the gateway in a nice location to give your neighborhood the joy of IoT!

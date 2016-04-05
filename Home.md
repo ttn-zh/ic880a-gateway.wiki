@@ -6,7 +6,7 @@ So you want to extend the coverage of [The Things Network](http://thethingsnetwo
 
 ## Ordering the parts
 
-Our gateway will be based on the IMST iC880a board. This is the most important piece, the rest are components you might even have already lying around.
+Our gateway will be based on the [IMST iC880a board](http://www.wireless-solutions.de/products/radiomodules/ic880a). This is the most important piece, the rest are components you might even have already lying around.
 
 Here's our shopping list:
 

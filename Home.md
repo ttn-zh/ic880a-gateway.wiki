@@ -50,6 +50,7 @@ Some things won't be easily accessible once we mount the boards, so better conne
 
 - Install the SD card in the RPi
 - Connect the WiFi dongle to RPi
+- Connect ethernet cable to RPi
 - Connect the pigtail to iC880a
 
 The stage is set! We can start mounting our gateway:
@@ -77,7 +78,6 @@ We're now ready to power up and start configuring our gateway!
 
 ## Setting up the software
 
-- Connect an Ethernet cable to the RPi
 - Plug the power supply of the RPi which will also power the concentrator board
 - From a computer in the same LAN, `ssh` into the RPi using the default hostname:
 

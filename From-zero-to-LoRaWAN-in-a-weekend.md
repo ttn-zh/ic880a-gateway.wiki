@@ -1,5 +1,3 @@
-# From zero to LoRaWAN in a weekend
-
 So you want to extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood but missed the kickstarter to buy a gateway?
 
 *Worry not!* It's really easy to build one yourself that is on par with most other gateways when it comes to specs, but is significantly cheaper.

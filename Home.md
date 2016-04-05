@@ -17,8 +17,8 @@ Pigtail for antenna            | EUR 6.5 (excl. tax)   | [IMST Webshop](http://w
 Raspberry Pi <sup>1</sup>      | EUR 32.-              | [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-2-modb-1gb/sbc-raspberry-pi-2-model-b-1gb/dp/2461030)
 Antenna 3dB <sup>2</sup>       | EUR 4.68              | [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899)
 Power Supply 2A with micro USB | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
+MicroSD Card (4Gb or more)            | ~ EUR 8 |
 Dual female Jumper Wires <sup>3</sup> | |
-microSD Card (4Gb or more)            | |
 Wifi dongle <sup>4</sup>              | | 
 
 <sup>[1]</sup> It should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems.
@@ -32,7 +32,7 @@ Wifi dongle <sup>4</sup>              | |
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
 
-- IP67 Enclosure
+- IP67 Enclosure (we got ours from [decentlab.ch](http://www.decentlab.ch/))
 - Mounting plate, screws and spacers
 
 Now sit and wait for the postman to make you happy.

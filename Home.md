@@ -27,7 +27,7 @@ Wifi dongle <sup>4</sup>              | |
 
 <sup>[3]</sup> 2x short ones (10cm) for power/ground; 5x long ones (20cm) for SPI
 
-<sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet. 
+<sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet. The alternative is to power the device via the Ethernet cable using a PoE splitter/injector.
 
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
@@ -135,6 +135,27 @@ And add the following block at the end of the file, replacing SSID and password 
         $ sudo ./install.sh spi
 
 - If you want to use the remote configuration option, please make sure you have created a JSON file named as your gateway EUI (e.g. `B827EBFFFE7B80CD.json`) in the [Gateway Remote Config repository](https://github.com/ttn-zh/gateway-remote-config). 
-- Unplug the Ethernet cable, close the enclosure and install the gateway in a nice location to give your neighborhood the joy of IoT!
+- Unplug the Ethernet cable and close the enclosure
+- **Big Success!** You should now have a running gateway in front of you!
 
 [[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/gateway.jpg|alt=Gateway ready]]
+
+## Wrapping up
+
+Depending on the kind of enclosure you selected, you might still need to do one more thing: put the power cable through the weather-proof cable holes.
+
+For this purpose, we will cut the micro USB end of the power supply, pass it through the hole, solder the wires to jumper wires, and finally connect 5v and GND to the Raspberry Pi:
+
+Micro USB  | RPi physical pin
+-----------|-----------------
+Supply 5V  | 4
+GND        | 9
+
+[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/power-via-gpio.jpg|alt=Gateway powered via RPi GPIOs]]
+
+And now we're really done!
+
+**Here's our final product!**
+[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/closed-gateway.png]]
+
+Now go install the gateway in a nice location to give your neighborhood the joy of IoT!

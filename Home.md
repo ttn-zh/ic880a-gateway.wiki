@@ -156,6 +156,6 @@ GND        | 9
 And now we're really done!
 
 **Here's our final product!**
-[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/closed-gateway.png]]
+[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/closed-gateway.jpg]]
 
 Now go install the gateway in a nice location to give your neighborhood the joy of IoT!

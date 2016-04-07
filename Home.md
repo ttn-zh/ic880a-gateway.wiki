@@ -151,7 +151,7 @@ Micro USB  | RPi physical pin
 Supply 5V  | 4
 GND        | 9
 
-In the following image, I used a tiny, generic breakout board to solder the wires. That is not really required, it's only to keep the cabling more tidy inside the box.
+In the following image, I used a tiny, generic breakout board with pin header to connect the wires. That is not really required, it's only to keep the cabling neatly arranged inside the box.
 
 [[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/power-via-gpio.jpg|alt=Gateway powered via RPi GPIOs]]
 

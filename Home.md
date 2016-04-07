@@ -32,7 +32,7 @@ Wifi dongle <sup>4</sup>              | |
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
 
-- IP67 Enclosure (we got ours from [decentlab.ch](http://www.decentlab.ch/))
+- IP67 Enclosure (we got ours from [decentlab.com](http://www.decentlab.com/))
 - Mounting plate, screws and spacers
 
 Now sit and wait for the postman to make you happy.

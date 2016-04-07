@@ -19,7 +19,7 @@ Antenna 3dB <sup>2</sup>       | EUR 4.68              | [Farnell](http://de.far
 Power Supply 2A with micro USB | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
 MicroSD Card (4Gb or more)            | ~ EUR 8 |
 Dual female Jumper Wires <sup>3</sup> | |
-Wifi dongle <sup>4</sup>              | | Not needed if you got a Raspberry Pi **3**
+Wifi dongle <sup>4</sup>              | |
 
 <sup>[1]</sup> It should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems.
 
@@ -27,7 +27,7 @@ Wifi dongle <sup>4</sup>              | | Not needed if you got a Raspberry Pi *
 
 <sup>[3]</sup> 2x short ones (10cm) for power/ground; 5x long ones (20cm) for SPI
 
-<sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet. The alternative is to power the device via the Ethernet cable using a PoE splitter/injector.
+<sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet and not using the Raspberry Pi 3, which already comes with built in WiFi. The alternative is to power the device via the Ethernet cable using a PoE splitter/injector.
 
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:

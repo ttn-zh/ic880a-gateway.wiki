@@ -15,7 +15,7 @@ Part                           | Price                 | Order/link
 iC880a concentrator board      | EUR 189.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html)
 Pigtail for antenna            | EUR 6.5 (excl. tax)   | [IMST Webshop](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html)
 Raspberry Pi <sup>1</sup>      | EUR 32.-              | RPi2: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-2-modb-1gb/sbc-raspberry-pi-2-model-b-1gb/dp/2461030) and RPi3: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-modb-1gb/raspberry-pi-3-model-b/dp/2525225)
-Antenna 3dB <sup>2</sup>       | EUR 4.68              | [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899)
+Antenna <sup>2</sup>           | EUR 4.68              | [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899)
 Power Supply 2A with micro USB | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
 MicroSD Card (4Gb or more)            | ~ EUR 8 |
 Dual female Jumper Wires <sup>3</sup> | |
@@ -23,7 +23,7 @@ WiFi dongle <sup>4</sup>              | |
 
 <sup>[1]</sup> It should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems. Right now, the RPi 3 is selling on Farnell for the same price as the 2, so just get a RPi 3 and you don't need a separate WiFi dongle.
 
-<sup>[2]</sup> The choice of antenna is huge, pick any you like with 3dB at least.
+<sup>[2]</sup> The choice of antenna is huge, pick any of your liking, as long as it is 1/2 wavelength and has 3dB or higher.
 
 <sup>[3]</sup> 2x short ones (10cm) for power/ground; 5x long ones (20cm) for SPI
 

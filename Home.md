@@ -135,7 +135,8 @@ And add the following block at the end of the file, replacing SSID and password 
         $ cd ~/ic880a-gateway
         $ sudo ./install.sh spi
 
-- If you want to use the remote configuration option, please make sure you have created a JSON file named as your gateway EUI (e.g. `B827EBFFFE7B80CD.json`) in the [Gateway Remote Config repository](https://github.com/ttn-zh/gateway-remote-config). 
+- If you want to use the remote configuration option, please make sure you have created a JSON file named as your gateway EUI (e.g. `B827EBFFFE7B80CD.json`) in the [Gateway Remote Config repository](https://github.com/ttn-zh/gateway-remote-config).
+- By default, the installer changes the hostname of your Raspeberry Pi to `ttn-gateway` (to prevent collisions with other Raspberry Pis in your network). You can override this in non-remote configuration mode.
 - Unplug the Ethernet cable and close the enclosure
 - **Big Success!** You should now have a running gateway in front of you!
 

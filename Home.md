@@ -37,6 +37,16 @@ That will get you a functional gateway, but you most likely want to have it in a
 
 Now sit and wait for the postman to make you happy.
 
+## Choosing the backhaul
+
+What is a **backhaul**? Backhaul refers to how the Raspberry Pi will be connected to the Internet.
+
+This guide focuses on using Wifi as backhaul, but you could also use Ethernet or 3G/4G.
+
+If you do have Ethernet available near the gateway, then prefer it over WiFi or 3G/4G. This is because having an additional radio signal inside the enclosure will cause noise. The software can handle the noisy environment, so it's not a big issue, but the less noisy, the better. You can combine this choice with Power-over-Ethernet to minimize the cabling going all the way up to the gateway.
+
+On the other hand, if you choose WiFi instead of Ethernet, then try to use a dongle with external antenna and move the antenna outside the enclosure to have less noise inside the box.
+
 ## Putting it all together
 
 And now comes the fun part!

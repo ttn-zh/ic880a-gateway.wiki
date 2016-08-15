@@ -30,7 +30,7 @@ WiFi dongle <sup>4</sup>              | |
 
 <sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet and not using the Raspberry Pi 3, which already comes with built in WiFi. The alternative is to power the device via the Ethernet cable using a PoE splitter/injector.
 
-<sup>[5]</sup> The [linked Pigtail is described as SMA Female](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html) but [is in fact RP-SMA Female](https://en.wikipedia.org/wiki/SMA_connector#Reverse_polarity_SMA). Since the linked antennas are SMA Male, you need an adapter.
+<sup>[5]</sup> Normally, the [pigtail](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html) is SMA, but on some orders IMST shipped one with a [RP-SMA Female connector](https://en.wikipedia.org/wiki/SMA_connector#Reverse_polarity_SMA). Since the linked antennas are SMA Male, you need an adapter in this case.
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
 

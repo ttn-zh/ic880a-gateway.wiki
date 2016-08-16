@@ -96,7 +96,7 @@ We're now ready to power up and start configuring our gateway!
         local $ ssh pi@raspberrypi.local
 
 - Default password of a plain-vanilla RASPBIAN install for user `pi` is `raspberry`.
-- Use `raspi-config` utility to **enable SPI** (`9 Advanced options -> A6 SPI`) and also expand the filesystem (`1 Expand filesystem`):
+- Use `raspi-config` utility to **enable SPI** (`9 Advanced options -> A6 SPI` or `A5 SPI` for v3) and also expand the filesystem (`1 Expand filesystem`):
 
         $ sudo raspi-config
 

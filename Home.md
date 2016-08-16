@@ -100,7 +100,7 @@ We're now ready to power up and start configuring our gateway!
 
         $ sudo raspi-config
 
-- Reboot
+- Reboot (`sudo reboot`)
 - Configure locales and time zone:
 
         $ sudo dpkg-reconfigure locales

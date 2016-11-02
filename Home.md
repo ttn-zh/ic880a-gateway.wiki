@@ -10,27 +10,27 @@ Our gateway will be based on the [IMST iC880a board](http://www.wireless-solutio
 
 Here's our shopping list:
 
-Part                           | Price                 | Order/link
--------------------------------|-----------------------|--------------------
-iC880a concentrator board      | EUR 189.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html)
-Pigtail for antenna            | EUR 6.5 (excl. tax)   | [IMST Webshop](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html)
-Raspberry Pi <sup>1</sup>      | EUR 32.-              | RPi2: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-2-modb-1gb/sbc-raspberry-pi-2-model-b-1gb/dp/2461030) and RPi3: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-modb-1gb/raspberry-pi-3-model-b/dp/2525225)
-Antenna <sup>2</sup>           | EUR 3.50 - EUR 8      | 3dBi: [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899), 5dBi: [Aliexpress](http://www.aliexpress.com/item/Free-shipping-customized-best-performance-High-Gain-5dBi-GSM-868mhz-900-1800mhz-magnetic-base-antenna/32592017287.html), 7dBi: [Aliexpress](http://www.aliexpress.com/store/product/868MHZ-915MHZ-GSM-3G-antenna-small-sucker-7dbi-aerial-3meters-SMA-male-2/1859567_32512220307.html), 7.5dBi [Aliexpress](http://www.aliexpress.com/item/868MHz-Antenna-7-5dBi-Gain/1870152812.html)
-RP-SMA Male to SMA Female adapter <sup>5</sup> | EUR 1.41            | [Aliexpress](http://www.aliexpress.com/item/Brass-Adapter-RP-SMA-Male-Jack-To-SMA-Female-Jack-Screw-Thread-Connector-90-Degrees-Right/32637688405.html)
-Power Supply 2A with micro USB | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
-MicroSD Card (4Gb or more)            | ~ EUR 8 |
-Dual female Jumper Wires <sup>3</sup> | |
+Part                             | Price                 | Order/link
+---------------------------------|-----------------------|--------------------
+iC880a concentrator board        | EUR 155.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html)
+Pigtail for antenna <sup>5</sup> | EUR 6.5 (excl. tax)   | [IMST Webshop](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html)
+Raspberry Pi <sup>1</sup>        | EUR 32.-              | RPi2: [Farnell](http://de.farnell.com/raspberry-pi/rpi2-modb-v1-2/sbc-raspberry-pi-2-model-b-v1/dp/2612474) and RPi3: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-modb-1gb/raspberry-pi-3-model-b/dp/2525225)
+Antenna <sup>2</sup>             | EUR 3.50 - EUR 8      | 3dBi: [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899), 5dBi: [Aliexpress](http://www.aliexpress.com/item/Free-shipping-customized-best-performance-High-Gain-5dBi-GSM-868mhz-900-1800mhz-magnetic-base-antenna/32592017287.html), 7dBi: [Aliexpress](http://www.aliexpress.com/store/product/868MHZ-915MHZ-GSM-3G-antenna-small-sucker-7dbi-aerial-3meters-SMA-male-2/1859567_32512220307.html), 7.5dBi [Aliexpress](http://www.aliexpress.com/item/868MHz-Antenna-7-5dBi-Gain/1870152812.html)
+Power Supply 2A with micro USB   | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
+MicroSD Card (4Gb or more)       | ~ EUR 8 |
+Backplane board OR dual female jumper wires <sup>3</sup> | | *Options:* Simple backplane: [OSHPark](https://oshpark.com/shared_projects/3jUKpqF6), Advanced backplane: [pcbs.io](https://pcbs.io/share/zvoQ4), or dual female jumper wires (2x short ones for power/ground; 5x long ones for SPI).
 WiFi dongle <sup>4</sup>              | |
 
-<sup>[1]</sup> It should work with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems. Right now, the RPi 3 is selling on Farnell for the same price as the 2, so just get a RPi 3 and you don't need a separate WiFi dongle.
+<sup>[1]</sup> It works with RPI 3, RPi 2 B, RPi B+ and even RPi Zero; but avoid the original revisions because the polyfuse might cause problems.
 
 <sup>[2]</sup> The choice of antenna is huge, pick any of your liking, as long as it is 1/2 wavelength and has 3dBi or higher.
 
-<sup>[3]</sup> 2x short ones (10cm) for power/ground; 5x long ones (20cm) for SPI
+<sup>[3]</sup> Using a backplane board instead of jumper wires is **strongly** recommended. Jumper wires can cause interference, and even thou the software will handle it, the performance of your gateway will be sub-optimal.
 
 <sup>[4]</sup> e.g. Edimax EW-7811UN. Only required if you connect via WiFi instead of Ethernet and not using the Raspberry Pi 3, which already comes with built in WiFi. The alternative is to power the device via the Ethernet cable using a PoE splitter/injector.
 
-<sup>[5]</sup> Normally, the [pigtail](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html) is SMA, but on some orders IMST shipped one with a [RP-SMA Female connector](https://en.wikipedia.org/wiki/SMA_connector#Reverse_polarity_SMA). Since the linked antennas are SMA Male, you need an adapter in this case.
+<sup>[5]</sup> Normally, the [pigtail](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html) is SMA, but on some orders IMST shipped one with a [RP-SMA Female connector](https://en.wikipedia.org/wiki/SMA_connector#Reverse_polarity_SMA). Since the linked antennas are SMA Male, you need an [RP-SMA Male to SMA Female adapter](http://www.aliexpress.com/item/Brass-Adapter-RP-SMA-Male-Jack-To-SMA-Female-Jack-Screw-Thread-Connector-90-Degrees-Right/32637688405.html) in this case.
+
 
 That will get you a functional gateway, but you most likely want to have it in a box. There are plenty of options, here's just one suggestion:
 

@@ -155,6 +155,21 @@ And add the following block at the end of the file, replacing SSID and password 
 
 [[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/gateway.jpg|alt=Gateway ready]]
 
+## Checking connection to TTN
+
+The best way to check if the gateway is working is registering it on the TTN Console.
+
+- Login to thethingsnetwork.org `Console`
+- Click on `Gateways -> register gateway`
+- Select the `packet forwarder` protocol
+- Enter your Gateway EUI (if is printed on start and end of the installer)
+- Enter any description 
+- Select `Europe 868Mhz` as frequency plan
+- Select the correct antenna placement according to your plans
+- Confirm clicking `Register gateway`
+
+Now you can see the status (which at this point should be `connected` if we did everything right) and traffic of your gateway!
+
 ## Wrapping up
 
 Depending on the kind of enclosure you selected, you might still need to do one more thing: put the power cable through the weather-proof cable holes.

@@ -161,7 +161,7 @@ The best way to check if the gateway is working is registering it on the TTN Con
 
 - Login to thethingsnetwork.org `Console`
 - Click on `Gateways -> register gateway`
-- Select the `packet forwarder` protocol
+- Enable checkbox `I'm using the legacy packet forwarder`
 - Enter your Gateway EUI (if is printed on start and end of the installer)
 - Enter any description 
 - Select `Europe 868Mhz` as frequency plan

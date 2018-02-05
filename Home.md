@@ -55,7 +55,7 @@ And now comes the fun part!
 
 First, let's prepare the SD card so that we can insert it on the RPi and be ready to boot:
 
-- Download [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/)
+- Download [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/)
 - Follow the [installation instructions](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to create the SD card
 - Create a new empty file named `ssh` (without extension) onto the `boot` partition of the SD card. This enables ssh on the RPi upon startup.
 

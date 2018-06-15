@@ -13,7 +13,7 @@ Here's our shopping list:
 Part                             | Price                 | Order/link
 ---------------------------------|-----------------------|--------------------
 iC880A-SPI concentrator board        | EUR 119.- (excl. tax) | [IMST Webshop](http://shop.imst.de/wireless-modules/lora-products/8/ic880a-spi-lorawan-concentrator-868-mhz)
-Pigtail for antenna <sup>1</sup> | EUR 6.5 (excl. tax)   | [IMST Webshop](http://webshop.imst.de/pigtail-for-ic880a-spi-and-ic880a-usb.html)
+Pigtail for antenna <sup>1</sup> | EUR 6.5 (excl. tax)   | [IMST Webshop](https://shop.imst.de/wireless-modules/accessories/20/u.fl-to-sma-pigtail-cable-for-ic880a-spi)
 Raspberry Pi <sup>2</sup>        | EUR 32.-              | RPi2: [Farnell](http://de.farnell.com/raspberry-pi/rpi2-modb-v1-2/sbc-raspberry-pi-2-model-b-v1/dp/2612474) and RPi3: [Farnell](http://de.farnell.com/raspberry-pi/raspberrypi-modb-1gb/raspberry-pi-3-model-b/dp/2525225)
 Antenna <sup>3</sup>             | EUR 3.50 - EUR 8      | 3dBi: [Farnell](http://de.farnell.com/rf-solutions/ant-8whip3h-sma/ant-868mhz-peitsche-gelenk-sma/dp/2305899), 5dBi: [Aliexpress](http://www.aliexpress.com/item/Free-shipping-customized-best-performance-High-Gain-5dBi-GSM-868mhz-900-1800mhz-magnetic-base-antenna/32592017287.html), 7dBi: [Aliexpress](http://www.aliexpress.com/store/product/868MHZ-915MHZ-GSM-3G-antenna-small-sucker-7dbi-aerial-3meters-SMA-male-2/1859567_32512220307.html), 7.5dBi [Aliexpress](http://www.aliexpress.com/item/868MHz-Antenna-7-5dBi-Gain/1870152812.html)
 Power Supply 2A with micro USB   | EUR 7.84              | [Farnell](http://de.farnell.com/stontronics/t5454dv/netzteil-raspberry-pi-5v-2a-micro/dp/2427498)
